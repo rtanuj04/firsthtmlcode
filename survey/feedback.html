@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Feedback Survey</h1>
+    <p><i>we value your feedback. Please fill out the form below:</i></p>
+    <form>
+        <!-- Name -->
+        <label for="name">name:</label>
+        <input type ="text" id="name"name="name" placeholder="enter your name"><br><br>
+
+        <!-- Email -->
+         <label for = "email">email</label>
+         <input type = "email" id="email" name="email" placeholder="type your email"><br><br>
+
+        <!-- Rating-->
+         <label><b>Are you satisfied with our service?</b></label><br>
+            <input type ="radio" name="Rating" value="Excellent">Excellent<br>
+            <input type ="radio" name="Rating" value="Good">Good<br>
+            <input type ="radio" name="Rating" value="Average">Average<br>  
+            <input type ="radio" name="Rating" value="Poor">Poor<br><br>
+        
+        <!--services-->
+        <label><b>Which services did you use?</b></label><br>
+            <input type="checkbox" name="services" value="Delivery">Delivery<br>
+            <input type="checkbox" name="services" value="Customer Support">Customer Support<br>
+            <input type="checkbox" name="services" value="Product Quality">Product Quality<br>
+            <input type="checkbox" name="services" value="Pricing">Pricing<br><br>
+        
+        <!--age-->
+        <label for="Age">age:</label><br>
+        <input type="number" id="age" name="age" min="10"   max="100" placeholder="enter your age"><br><br>
+        <!--feedback-->
+        <label for="Feedback">additional feedback:</label><br>
+        <textarea id="feedback" name="feedback" rows="4" cols="50" placeholder="write your feedback here..."></textarea><br><br>
+        <input type="submit" value="Submit Feedback">
+    </form>
+</body>
+</html>
